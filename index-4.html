@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore - Premium Electronics</title>
+    <link rel="stylesheet" href="styles4.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav-container">
+            <div class="logo">🛒 TechStore</div>
+            <ul class="nav-menu">
+                <li><a href="#home" onclick="showSection('home')">Home</a></li>
+                <li><a href="#products" onclick="showSection('products')">Products</a></li>
+                <li><a href="#about" onclick="showSection('about')">About</a></li>
+                <li><a href="#contact" onclick="showSection('contact')">Contact</a></li>
+            </ul>
+            <a href="#" class="cart-icon" onclick="toggleCart()">
+                🛒 Cart
+                <span class="cart-count" id="cartCount">0</span>
+            </a>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">☰</button>
+        </nav>
+    </header>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Home Section -->
+        <section id="home" class="hero">
+            <h1>Premium Electronics Store</h1>
+            <p>Discover the latest technology with unbeatable prices and quality</p>
+            <button class="btn btn-primary" onclick="scrollToSection('products')" style="margin-top: 1rem; padding: 1rem 2rem; font-size: 1.1rem;">
+                Shop Now 🛍️
+            </button>
+            
+            <!-- Customer Stats -->
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; margin-top: 3rem; padding: 2rem; background: rgba(255,255,255,0.1); border-radius: 15px; backdrop-filter: blur(10px);">
+                <div style="text-align: center;">
+                    <div style="font-size: 3rem; margin-bottom: 0.5rem;">⭐</div>
+                    <div style="font-size: 2rem; font-weight: bold;">4.9/5</div>
+                    <div style="opacity: 0.9;">Customer Rating</div>
+                </div>
+                <div style="text-align: center;">
+                    <div style="font-size: 3rem; margin-bottom: 0.5rem;">🚚</div>
+                    <div style="font-size: 2rem; font-weight: bold;">24h</div>
+                    <div style="opacity: 0.9;">Fast Delivery</div>
+                </div>
+                <div style="text-align: center;">
+                    <div style="font-size: 3rem; margin-bottom: 0.5rem;">🛡️</div>
+                    <div style="font-size: 2rem; font-weight: bold;">2 Years</div>
+                    <div style="opacity: 0.9;">Warranty</div>
+                </div>
+                <div style="text-align: center;">
+                    <div style="font-size: 3rem; margin-bottom: 0.5rem;">💝</div>
+                    <div style="font-size: 2rem; font-weight: bold;">50K+</div>
+                    <div style="opacity: 0.9;">Happy Customers</div>
+                </div>
+            </div>
+
+            <!-- Customer Testimonials -->
+            <div style="margin-top: 3rem;">
+                <h3 style="font-size: 2rem; margin-bottom: 2rem; text-align: center;">What Our Customers Say</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+                    <div style="background: rgba(255,255,255,0.15); padding: 2rem; border-radius: 15px; backdrop-filter: blur(10px);">
+                        <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
+                            <div style="width: 50px; height: 50px; background: linear-gradient(45deg, #ff6b6b, #feca57); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.5rem;">👨</div>
+                            <div>
+                                <div style="font-weight: bold;">Alex Johnson</div>
+                                <div style="opacity: 0.8; font-size: 0.9rem;">Verified Buyer</div>
+                            </div>
+                        </div>
+                        <div style="color: #ffd700; margin-bottom: 1rem;">⭐⭐⭐⭐⭐</div>
+                        <p style="font-style: italic; line-height: 1.6;">"Amazing service! Got my MacBook Pro delivered the next day. The quality is exactly as described and the customer support is outstanding!"</p>
+                    </div>
+                    
+                    <div style="background: rgba(255,255,255,0.15); padding: 2rem; border-radius: 15px; backdrop-filter: blur(10px);">
+                        <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
+                            <div style="width: 50px; height: 50px; background: linear-gradient(45deg, #a8e6cf, #88d8c0); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.5rem;">👩</div>
+                            <div>
+                                <div style="font-weight: bold;">Sarah Chen</div>
+                                <div style="opacity: 0.8; font-size: 0.9rem;">Tech Enthusiast</div>
+                            </div>
+                        </div>
+                        <div style="color: #ffd700; margin-bottom: 1rem;">⭐⭐⭐⭐⭐</div>
+                        <p style="font-style: italic; line-height: 1.6;">"Best prices I've found online! The iPhone 15 Pro was $200 cheaper than other stores. Authentic product with full warranty. Highly recommend!"</p>
+                    </div>
+                    
+                    <div style="background: rgba(255,255,255,0.15); padding: 2rem; border-radius: 15px; backdrop-filter: blur(10px);">
+                        <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
+                            <div style="width: 50px; height: 50px; background: linear-gradient(45deg, #ffd93d, #ff6b6b); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.5rem;">👨</div>
+                            <div>
+                                <div style="font-weight: bold;">Mike Rodriguez</div>
+                                <div style="opacity: 0.8; font-size: 0.9rem;">Business Owner</div>
+                            </div>
+                        </div>
+                        <div style="color: #ffd700; margin-bottom: 1rem;">⭐⭐⭐⭐⭐</div>
+                        <p style="font-style: italic; line-height: 1.6;">"Bought 10 laptops for my team. Bulk discount was fantastic and all devices arrived perfectly packaged. TechStore is now our go-to supplier!"</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Featured Categories -->
+            <div style="margin-top: 3rem;">
+                <h3 style="font-size: 2rem; margin-bottom: 2rem; text-align: center;">Shop by Category</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem;">
+                    <div onclick="showSection('products'); filterByCategory('smartphone')" style="background: rgba(255,255,255,0.15); padding: 2rem; border-radius: 15px; backdrop-filter: blur(10px); text-align: center; cursor: pointer; transition: transform 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='translateY(0)'">
+                        <div style="font-size: 3rem; margin-bottom: 1rem;">📱</div>
+                        <h4 style="font-size: 1.3rem; margin-bottom: 0.5rem;">Smartphones</h4>
+                        <p style="opacity: 0.8;">Latest models from top brands</p>
+                    </div>
+                    <div onclick="showSection('products'); filterByCategory('laptop')" style="background: rgba(255,255,255,0.15); padding: 2rem; border-radius: 15px; backdrop-filter: blur(10px); text-align: center; cursor: pointer; transition: transform 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='translateY(0)'">
+                        <div style="font-size: 3rem; margin-bottom: 1rem;">💻</div>
+                        <h4 style="font-size: 1.3rem; margin-bottom: 0.5rem;">Laptops</h4>
+                        <p style="opacity: 0.8;">Powerful computing solutions</p>
+                    </div>
+                    <div onclick="showSection('products'); filterByCategory('headphones')" style="background: rgba(255,255,255,0.15); padding: 2rem; border-radius: 15px; backdrop-filter: blur(10px); text-align: center; cursor: pointer; transition: transform 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='translateY(0)'">
+                        <div style="font-size: 3rem; margin-bottom: 1rem;">🎧</div>
+                        <h4 style="font-size: 1.3rem; margin-bottom: 0.5rem;">Audio</h4>
+                        <p style="opacity: 0.8;">Premium sound experience</p>
+                    </div>
+                    <div onclick="showSection('products'); filterByCategory('tablet')" style="background: rgba(255,255,255,0.15); padding: 2rem; border-radius: 15px; backdrop-filter: blur(10px); text-align: center; cursor: pointer; transition: transform 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='translateY(0)'">
+                        <div style="font-size: 3rem; margin-bottom: 1rem;">📱</div>
+                        <h4 style="font-size: 1.3rem; margin-bottom: 0.5rem;">Tablets</h4>
+                        <p style="opacity: 0.8;">Portable productivity tools</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section id="products" style="display: none;">
+            <h2 style="text-align: center; color: white; font-size: 2.5rem; margin-bottom: 2rem;">Our Products</h2>
+            
+            <!-- Filters -->
+            <section class="filters">
+            <div class="filter-group">
+                <label for="categoryFilter">Category:</label>
+                <select id="categoryFilter" onchange="filterProducts()">
+                    <option value="">All Categories</option>
+                    <option value="smartphone">Smartphones</option>
+                    <option value="laptop">Laptops</option>
+                    <option value="headphones">Headphones</option>
+                    <option value="tablet">Tablets</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label for="priceFilter">Max Price:</label>
+                <input type="range" id="priceFilter" min="0" max="2000" value="2000" oninput="filterProducts()">
+                <span id="priceValue">$2000</span>
+            </div>
+            <div class="filter-group">
+                <label for="searchFilter">Search:</label>
+                <input type="text" id="searchFilter" placeholder="Search products..." oninput="filterProducts()">
+            </div>
+        </section>
+
+            <!-- Products Grid -->
+            <section class="products-grid" id="productsGrid">
+                <!-- Products will be dynamically loaded here -->
+            </section>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" style="display: none;">
+            <div class="hero" style="text-align: left;">
+                <h2 style="font-size: 2.5rem; margin-bottom: 2rem;">About TechStore</h2>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: center;">
+                    <div>
+                        <h3 style="font-size: 1.8rem; margin-bottom: 1rem; color: #fff;">Our Story</h3>
+                        <p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 1.5rem;">
+                            Founded in 2020, TechStore has been at the forefront of bringing cutting-edge technology to consumers worldwide. We believe that everyone deserves access to premium electronics at fair prices.
+                        </p>
+                        <p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 1.5rem;">
+                            Our team of tech enthusiasts carefully curates each product, ensuring quality, innovation, and value. From the latest smartphones to powerful laptops, we've got your tech needs covered.
+                        </p>
+                        
+                        <h3 style="font-size: 1.8rem; margin-bottom: 1rem; color: #fff;">Why Choose Us?</h3>
+                        <ul style="font-size: 1.1rem; line-height: 1.8; list-style: none; padding: 0;">
+                            <li style="margin-bottom: 0.8rem;">✅ Premium quality products from trusted brands</li>
+                            <li style="margin-bottom: 0.8rem;">✅ Competitive prices with regular discounts</li>
+                            <li style="margin-bottom: 0.8rem;">✅ Fast and secure shipping worldwide</li>
+                            <li style="margin-bottom: 0.8rem;">✅ 24/7 customer support</li>
+                            <li style="margin-bottom: 0.8rem;">✅ 30-day money-back guarantee</li>
+                        </ul>
+                    </div>
+                    <div style="text-align: center;">
+                        <div style="font-size: 8rem; margin-bottom: 1rem;">🏪</div>
+                        <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">Trusted by 50,000+ Customers</h3>
+                        <div style="display: flex; justify-content: center; gap: 1rem; margin-top: 2rem;">
+                            <div style="text-align: center;">
+                                <div style="font-size: 2rem; font-weight: bold;">50K+</div>
+                                <div>Happy Customers</div>
+                            </div>
+                            <div style="text-align: center;">
+                                <div style="font-size: 2rem; font-weight: bold;">1000+</div>
+                                <div>Products</div>
+                            </div>
+                            <div style="text-align: center;">
+                                <div style="font-size: 2rem; font-weight: bold;">99%</div>
+                                <div>Satisfaction Rate</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" style="display: none;">
+            <div class="hero" style="text-align: left;">
+                <h2 style="font-size: 2.5rem; margin-bottom: 2rem; text-align: center;">Get In Touch</h2>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem;">
+                    <div>
+                        <h3 style="font-size: 1.8rem; margin-bottom: 1.5rem;">Contact Information</h3>
+                        
+                        <div style="margin-bottom: 2rem;">
+                            <h4 style="font-size: 1.3rem; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
+                                📞 Phone Support
+                            </h4>
+                            <p style="font-size: 1.1rem; margin-bottom: 0.5rem;">
+                                <strong>Sales:</strong> <a href="tel:+1-800-TECH-STORE" style="color: #fff; text-decoration: underline;">+1 (800) TECH-STORE</a>
+                            </p>
+                            <p style="font-size: 1.1rem; margin-bottom: 0.5rem;">
+                                <strong>Support:</strong> <a href="tel:+1-800-SUPPORT" style="color: #fff; text-decoration: underline;">+1 (800) SUPPORT</a>
+                            </p>
+                            <p style="font-size: 0.9rem; opacity: 0.8;">Available 24/7</p>
+                        </div>
+
+                        <div style="margin-bottom: 2rem;">
+                            <h4 style="font-size: 1.3rem; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
+                                📧 Email Support
+                            </h4>
+                            <p style="font-size: 1.1rem; margin-bottom: 0.5rem;">
+                                <strong>General:</strong> <a href="mailto:info@techstore.com" style="color: #fff; text-decoration: underline;">info@techstore.com</a>
+                            </p>
+                            <p style="font-size: 1.1rem; margin-bottom: 0.5rem;">
+                                <strong>Support:</strong> <a href="mailto:support@techstore.com" style="color: #fff; text-decoration: underline;">support@techstore.com</a>
+                            </p>
+                            <p style="font-size: 0.9rem; opacity: 0.8;">Response within 2 hours</p>
+                        </div>
+
+                        <div style="margin-bottom: 2rem;">
+                            <h4 style="font-size: 1.3rem; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
+                                🌐 Social Media
+                            </h4>
+                            <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                                <a href="https://linkedin.com/company/techstore" target="_blank" style="background: #0077b5; color: white; padding: 0.8rem 1.5rem; border-radius: 8px; text-decoration: none; display: flex; align-items: center; gap: 0.5rem; transition: transform 0.3s ease;" onmouseover="this.style.transform='translateY(-2px)'" onmouseout="this.style.transform='translateY(0)'">
+                                    💼 LinkedIn
+                                </a>
+                                <a href="https://twitter.com/techstore" target="_blank" style="background: #1da1f2; color: white; padding: 0.8rem 1.5rem; border-radius: 8px; text-decoration: none; display: flex; align-items: center; gap: 0.5rem; transition: transform 0.3s ease;" onmouseover="this.style.transform='translateY(-2px)'" onmouseout="this.style.transform='translateY(0)'">
+                                    🐦 Twitter
+                                </a>
+                                <a href="https://facebook.com/techstore" target="_blank" style="background: #4267b2; color: white; padding: 0.8rem 1.5rem; border-radius: 8px; text-decoration: none; display: flex; align-items: center; gap: 0.5rem; transition: transform 0.3s ease;" onmouseover="this.style.transform='translateY(-2px)'" onmouseout="this.style.transform='translateY(0)'">
+                                    📘 Facebook
+                                </a>
+                            </div>
+                        </div>
+
+                        <div>
+                            <h4 style="font-size: 1.3rem; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
+                                📍 Visit Our Store
+                            </h4>
+                            <p style="font-size: 1.1rem; line-height: 1.6;">
+                                123 Tech Avenue<br>
+                                Silicon Valley, CA 94025<br>
+                                United States
+                            </p>
+                            <p style="font-size: 0.9rem; opacity: 0.8; margin-top: 0.5rem;">
+                                Mon-Fri: 9AM-8PM | Sat-Sun: 10AM-6PM
+                            </p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h3 style="font-size: 1.8rem; margin-bottom: 1.5rem;">Send us a Message</h3>
+                        <form style="background: rgba(255, 255, 255, 0.1); padding: 2rem; border-radius: 15px; backdrop-filter: blur(10px);" onsubmit="handleContactForm(event)">
+                            <div style="margin-bottom: 1.5rem;">
+                                <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Name *</label>
+                                <input type="text" required style="width: 100%; padding: 0.8rem; border: 2px solid rgba(255,255,255,0.3); border-radius: 8px; background: rgba(255,255,255,0.1); color: white; font-size: 1rem;" placeholder="Your full name">
+                            </div>
+                            <div style="margin-bottom: 1.5rem;">
+                                <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Email *</label>
+                                <input type="email" required style="width: 100%; padding: 0.8rem; border: 2px solid rgba(255,255,255,0.3); border-radius: 8px; background: rgba(255,255,255,0.1); color: white; font-size: 1rem;" placeholder="your@email.com">
+                            </div>
+                            <div style="margin-bottom: 1.5rem;">
+                                <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Subject</label>
+                                <select style="width: 100%; padding: 0.8rem; border: 2px solid rgba(255,255,255,0.3); border-radius: 8px; background: rgba(255,255,255,0.1); color: white; font-size: 1rem;">
+                                    <option value="general">General Inquiry</option>
+                                    <option value="support">Technical Support</option>
+                                    <option value="sales">Sales Question</option>
+                                    <option value="partnership">Partnership</option>
+                                </select>
+                            </div>
+                            <div style="margin-bottom: 2rem;">
+                                <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Message *</label>
+                                <textarea required rows="5" style="width: 100%; padding: 0.8rem; border: 2px solid rgba(255,255,255,0.3); border-radius: 8px; background: rgba(255,255,255,0.1); color: white; font-size: 1rem; resize: vertical;" placeholder="How can we help you?"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary" style="width: 100%; padding: 1rem; font-size: 1.1rem;">
+                                Send Message 📤
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h2>Shopping Cart</h2>
+            <button class="close-cart" onclick="toggleCart()">✕</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Cart items will be dynamically loaded here -->
+        </div>
+        <div class="cart-total">
+            <h3>Order Summary</h3>
+            <div class="total-amount" id="totalAmount">$0.00</div>
+            <button class="btn btn-primary" onclick="checkout()" style="width: 100%;">
+                Proceed to Checkout
+            </button>
+        </div>
+    </div>
+
+    <!-- Overlay -->
+    <div class="overlay" id="overlay" onclick="toggleCart()"></div>
+
+    <!-- Notification -->
+    <div class="notification" id="notification"></div>
+
+    <!-- Product Detail Modal -->
+    <div id="productModal" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.8); z-index: 3000; display: none; align-items: center; justify-content: center; padding: 2rem;">
+        <div style="background: rgba(255,255,255,0.95); backdrop-filter: blur(20px); border-radius: 20px; max-width: 600px; width: 100%; max-height: 80vh; overflow-y: auto; position: relative;">
+            <button onclick="closeProductModal()" style="position: absolute; top: 1rem; right: 1rem; background: none; border: none; font-size: 2rem; cursor: pointer; color: #666; z-index: 1;">✕</button>
+            <div id="modalContent" style="padding: 2rem;">
+                <!-- Product details will be loaded here -->
+            </div>
+        </div>
+    </div>
+    <script src="script4.js"></script>
+
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'97c81e9b10d185bf',t:'MTc1NzQzNTk0NC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
